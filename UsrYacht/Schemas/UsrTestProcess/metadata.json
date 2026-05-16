@@ -1,0 +1,118 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+      "A2": "UsrTestProcess",
+      "A5": "ec443b0b-f067-48eb-b1b8-534a29b73226",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "da1b8a23-cfad-49ce-94d0-12b90d9eb84d",
+      "B8": "8.3.3.3193",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ10": true,
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+        "A4": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "ed521245-2bd2-426f-9a00-1a9d4f07f02c",
+          "A2": "LaneSet1",
+          "A3": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A4": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A5": "da1b8a23-cfad-49ce-94d0-12b90d9eb84d",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "BM4": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+              "UId": "0b44006a-d12d-4baa-8436-c1e9812114df",
+              "A2": "Lane1",
+              "A3": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+              "A4": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+              "A5": "da1b8a23-cfad-49ce-94d0-12b90d9eb84d",
+              "IL2": "ed521245-2bd2-426f-9a00-1a9d4f07f02c",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "ed521245-2bd2-426f-9a00-1a9d4f07f02c",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaStartEvent",
+          "UId": "753aa69d-ae77-4809-ba9d-3cced29a3e81",
+          "A2": "StartEvent1",
+          "A3": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A4": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A5": "da1b8a23-cfad-49ce-94d0-12b90d9eb84d",
+          "IL2": "0b44006a-d12d-4baa-8436-c1e9812114df",
+          "BL3": "50;184",
+          "BL7": "53818048-7868-48f6-ada0-0ebaa65af628",
+          "BL8": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "89fe4997-7dbc-42a2-bb88-4e418fcf53ec",
+          "A2": "TerminateEvent1",
+          "A3": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A4": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A5": "da1b8a23-cfad-49ce-94d0-12b90d9eb84d",
+          "IL2": "0b44006a-d12d-4baa-8436-c1e9812114df",
+          "BL3": "600;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "d30fcb42-a3e7-49b4-92fa-75e8e53e4be8",
+          "A2": "SequenceFlow1",
+          "A3": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A4": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "A5": "da1b8a23-cfad-49ce-94d0-12b90d9eb84d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "b7e746c6-4b56-40ec-ad44-66001a995d0e",
+          "CI1": "753aa69d-ae77-4809-ba9d-3cced29a3e81",
+          "CI2": "89fe4997-7dbc-42a2-bb88-4e418fcf53ec",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK34": "en-US",
+      "Labels": [],
+      "BK24": []
+    }
+  }
+}
